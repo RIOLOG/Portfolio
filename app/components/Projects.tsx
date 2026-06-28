@@ -91,7 +91,6 @@ export default function Projects() {
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '10px' }}>
                 <div style={{ flex: 1 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '4px', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '20px' }}>{p.emoji}</span>
                     <h3 style={{ fontFamily: "'Syne', sans-serif", fontWeight: 700, fontSize: '22px', color: 'var(--text)' }}>{p.name}</h3>
                     <a
                       href={p.link} target="_blank" rel="noreferrer"
